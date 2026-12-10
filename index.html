@@ -287,6 +287,7 @@ body.lock{overflow:hidden;height:100vh}
 .letter{gap:10px;justify-content:flex-start;padding-top:6%}
 .letter .lcrest{width:35%;filter:drop-shadow(0 2px 3px #8f6a1c40)}
 .letter span{font-size:clamp(1.5rem,6.4vw,2.5rem);line-height:1.1;text-align:center}
+a.venue{cursor:pointer}a.venue:hover{transform:translateY(-2px)}a.venue:active{transform:scale(.97)}
 </style>
 </head>
 <body class="lock">
@@ -426,11 +427,11 @@ body.lock{overflow:hidden;height:100vh}
 
     <section class="box vb rv" style="--i:6" aria-label="Venue">
       <span class="pill">Venue</span>
-      <!-- Map link: when ready, change this div to <a href="YOUR-MAP-LINK" target="_blank" rel="noopener"> ... </a> -->
-      <div class="venue">
+      <!-- Paste your Google Maps share link in the href below -->
+      <a class="venue" id="mapLink" href="https://maps.app.goo.gl/uuznKLjGefYqQJF69?g_st=aw" target="_blank" rel="noopener" aria-label="Open Fatima Marriage Hall in Google Maps">
         <svg class="hi" viewBox="0 0 32 32" aria-hidden="true"><g fill="none" stroke="#ffe7a8" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"><path d="M16 1.8V5"/><path d="M10 14c0-5 3-7 6-9 3 2 6 4 6 9" fill="#ffe7a833"/><path d="M7 14h18v14H7z"/><path d="M13.5 28v-5.5a2.5 2.5 0 0 1 5 0V28"/><path d="M3 28V17h4M29 28V17h-4"/><path d="M3 17l2-3.5L7 17M25 17l2-3.5L29 17"/><path d="M2 28h28"/><circle cx="11" cy="19" r=".8" fill="#ffe7a8"/><circle cx="21" cy="19" r=".8" fill="#ffe7a8"/></g></svg>
         <span>Fatima Marriage Hall<small>Opposite Boys Degree College, Multan Road, Muzaffargarh</small></span>
-      </div>
+      </a>
       <a class="tel" href="tel:03029074759">0302-9074759</a>
       <div class="btns"><a class="f" href="tel:03029074759">Call</a><a href="https://wa.me/923029074759" target="_blank" rel="noopener">WhatsApp</a></div>
     </section>
